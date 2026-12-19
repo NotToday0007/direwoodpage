@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#062719">
+  <meta name="description" content="Open your exclusive surprise gift from DIREWOOD Accessories.">
+  <meta property="og:title" content="A Surprise from DIREWOOD">
+  <meta property="og:description" content="A little surprise is waiting. Open your DIREWOOD gift.">
+  <meta property="og:type" content="website">
+  <title>DIREWOOD — A Surprise for You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+  <div class="orbit orbit-a"></div>
+  <div class="orbit orbit-b"></div>
+  <div class="particles" id="particles" aria-hidden="true"></div>
+
+  <main class="site">
+    <header class="header">
+      <a class="logo-link" href="https://direwood.shop/" aria-label="DIREWOOD home">
+        <img src="assets/direwood-logo.webp" class="logo" alt="DIREWOOD Accessories logo">
+      </a>
+      <div class="header-note"><span class="status-dot"></span> A PRIVATE LITTLE SURPRISE</div>
+    </header>
+
+    <section class="intro screen" id="intro-screen">
+      <div class="top-kicker"><span></span> THE DIREWOOD GIFT EXPERIENCE <span></span></div>
+      <h1>A little surprise.<br><em>A lasting impression.</em></h1>
+      <p class="intro-text">Something special is waiting for you.<br>Open your gift and discover your DIREWOOD surprise.</p>
+
+      <button class="gift-stage" id="gift-button" type="button" aria-label="Open your surprise gift">
+        <span class="stage-halo"></span>
+        <span class="stage-ring ring-one"></span>
+        <span class="stage-ring ring-two"></span>
+        <span class="light-beam"></span>
+        <span class="gift" id="gift">
+          <span class="gift-shadow"></span>
+          <span class="gift-base">
+            <span class="gift-front-ribbon"></span>
+            <span class="gift-side-shine"></span>
+          </span>
+          <span class="gift-lid">
+            <span class="lid-ribbon"></span>
+            <span class="bow bow-left"></span>
+            <span class="bow bow-right"></span>
+            <span class="bow-knot"></span>
+          </span>
+        </span>
+        <span class="gift-caption">TAP THE GIFT TO REVEAL</span>
+      </button>
+
+      <button class="open-button" id="open-cta" type="button">
+        <span>OPEN YOUR GIFT</span><b>↗</b>
+      </button>
+      <div class="trust-line"><span>✧</span> A little DIREWOOD magic, made for you <span>✧</span></div>
+    </section>
+
+    <section class="reveal screen hidden" id="reveal-screen" aria-live="polite">
+      <div class="reveal-rays"></div>
+      <div class="success-symbol">✦</div>
+      <div class="top-kicker"><span></span> YOUR DIREWOOD SURPRISE <span></span></div>
+      <h2>It's yours.<br><em>Enjoy the moment.</em></h2>
+      <p class="reveal-intro">Congratulations! You've received:</p>
+
+      <article class="reward-ticket">
+        <div class="ticket-top"><span>DIREWOOD ACCESSORIES</span><span class="ticket-star">✧</span></div>
+        <div class="ticket-label">YOUR EXCLUSIVE GIFT</div>
+        <div class="reward-name" id="reward-name">10% OFF</div>
+        <p class="reward-description" id="reward-description">A little something extra for your next order.</p>
+        <div class="ticket-divider"><i></i><i></i></div>
+        <div class="code-row">
+          <div class="code-info"><small>YOUR GIFT REFERENCE CODE</small><strong id="reward-code">DW-XXXXXX</strong></div>
+          <button class="copy-button" id="copy-code" type="button">COPY CODE</button>
+        </div>
+        <div class="ticket-footer">A GIFT FROM DIREWOOD · MAKE EVERY MOMENT COUNT</div>
+      </article>
+
+      <div class="redeem-note">
+        <span class="note-icon">✉</span>
+        <div><strong>How to claim your gift</strong><p>Before placing your order, send this code to <b>DIREWOOD Inbox</b> on Facebook. We'll verify your gift and guide you through your purchase.</p></div>
+      </div>
+
+      <a class="shop-button" href="https://direwood.shop/" target="_blank" rel="noopener">
+        <span>VISIT DIREWOOD.SHOP</span><b>↗</b>
+      </a>
+      <p class="small-note">Remember: message us with your gift code before purchasing.</p>
+      <button class="restart-button" id="restart-button" type="button">← Back to the beginning</button>
+    </section>
+
+    <footer class="footer">
+      <span>© <span id="year"></span> DIREWOOD ACCESSORIES</span>
+      <span>WATCH · SUNGLASSES · WALLETS · BELTS</span>
+    </footer>
+  </main>
+  <div class="confetti-layer" id="confetti-layer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
